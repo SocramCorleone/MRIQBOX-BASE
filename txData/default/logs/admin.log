@@ -1,0 +1,8 @@
+================================================================
+======== txAdmin v8.0.1 atop fxserver 19413 Starting - 12/09/2025 10:42:50
+================================================================
+[10:43:11][SocramCorleone] created admins file
+[10:43:39][SocramCorleone] Config changes: general.serverName
+[10:43:39][SocramCorleone] Changing global settings via setup stepper and started Deployer.
+[10:44:30][SocramCorleone] Setting recipe.
+[10:45:42][SocramCorleone] Running recipe.
